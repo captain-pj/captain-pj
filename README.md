@@ -2,7 +2,7 @@
 
 **Filmmaker, coder, experimenter, storyteller.**
 
-I build interactive work where engineering meets visual storytelling. That's 15+ years of front-end and UX engineering: Staff Software Engineer at ServiceNow, Senior UX Engineer at Twitter (where I built the component library used by 1,000+ engineers), and interactive work at Fox and FX. I also designed and taught the JavaScript Remote course at General Assembly. Alongside it, VFX and animation (Gnomon, particle dynamics), post-production on national commercials, and a degree in astrophysics, which explains the stars.
+I build interactive work where engineering meets visual storytelling. That's 15+ years of front-end and UX engineering: Staff Software Engineer at ServiceNow, Senior UX Engineer at Twitter (where I built the component library used by 1,000+ engineers), and interactive work at Fox and FX. I also designed and taught the JavaScript Remote and Front End courses at General Assembly. Alongside it, VFX and animation (Gnomon, particle dynamics), post-production on national commercials, and a degree in astrophysics, which explains the obsession with the stars.
 
 ### Featured
 
